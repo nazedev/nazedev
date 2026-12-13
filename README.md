@@ -1,6 +1,6 @@
 <div align="center">
     <a href="https://youtube.com/c/Nazedev">
-        <img src="https://readme-typing-svg.herokuapp.com?font=Shadows+Into+Light&size=50&duration=5500&color=f70787&background=FF673200&center=true&vCenter=true&lines=Hello,+I+am+Nazedev;Welcome+to+my+GitHub+😊" alt="Typing SVG" />
+        <img src="https://readme-typing-svg.herokuapp.com?font=Shadows+Into+Light&size=50&duration=5500&color=f70787&background=FF673200&center=true&vCenter=true&lines=Hello,+I+am+Nazedev;%20Welcome+to+my+GitHub+😊" alt="Typing SVG" />
     </a>
 </div>
 
