@@ -36,6 +36,6 @@
 
 ### Github Stats 🚀
 
-<p align="center"><a href="https://github.com/nazedev"><img src="https://github-readme-stats-tan-two-27.vercel.app/api?username=nazedev&show_icons=true&theme=chartreuse-dark&include_all_commits=true&count_private=true&rank_icon=github"></a></p>
+<p align="center"><a href="https://github.com/nazedev"><img src="https://github-readme-stats-tan-two-27.vercel.app/api?username=nazedev&show_icons=true&theme=chartreuse-dark&include_all_commits=true&count_private=true&rank_icon=default"></a></p>
 <p align="center"><a href="https://github.com/nazedev"><img src="https://streak-stats.demolab.com/?user=nazedev&theme=chartreuse-dark"></a></p>
 <p align="center"><a href="https://github.com/nazedev"><img src="https://github-readme-stats-tan-two-27.vercel.app/api/top-langs/?username=nazedev&theme=chartreuse-dark&layout=compact"></a></p> 
